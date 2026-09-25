@@ -4,8 +4,6 @@
 
 <br>
 
-# LuNa
-
 ### GAME CLIENT PROGRAMMER
 
 **복잡한 게임 규칙을, 손맛이 느껴지는 플레이 경험으로 구현합니다.**<br>
