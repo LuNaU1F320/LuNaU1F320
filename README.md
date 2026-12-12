@@ -3,17 +3,12 @@
 
 ### GAME CLIENT PROGRAMMER
 
-**복잡한 게임 규칙을, 손맛이 느껴지는 플레이 경험으로 구현합니다.**<br>
-*I turn complex gameplay rules into responsive, playable systems.*
-
 <br>
 
 [![Unreal Engine](https://img.shields.io/badge/UNREAL_ENGINE-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)](https://github.com/LuNaU1F320/AstroRail)
 [![Unity](https://img.shields.io/badge/UNITY-000000?style=for-the-badge&logo=unity&logoColor=white)](https://github.com/LuNaU1F320/PokeRogue)
 [![C++](https://img.shields.io/badge/C++-6C4DFF?style=for-the-badge&logo=cplusplus&logoColor=white)](https://github.com/LuNaU1F320/AstroRail)
 [![C Sharp](https://img.shields.io/badge/C%23-00B8D9?style=for-the-badge&logo=csharp&logoColor=white)](https://github.com/LuNaU1F320/PokeRogue)
-
-<br>
 
 [![Email](https://img.shields.io/badge/CONTACT-EA4AAA?style=flat-square&logo=gmail&logoColor=white)](mailto:lunau1f320@gmail.com)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LuNaU1F320)
