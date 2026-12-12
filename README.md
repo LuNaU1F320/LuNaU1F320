@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="./assets/luna-profile-hero.png" alt="LuNa — game client programmer" width="100%" />
-
 <br>
 
 ### GAME CLIENT PROGRAMMER
