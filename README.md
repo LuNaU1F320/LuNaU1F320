@@ -45,12 +45,27 @@ GAMEPLAY IDEA  →  SYSTEM DESIGN  →  DATA & STATE  →  PLAYER FEEDBACK
 
 <br>
 
+## ✦ Now Building
+
+| | Project | Status |
+|:--:|:--|:--|
+| 🌾 | **쌀키우기** — Unity 6 기반 3D 농사 자동화 게임 | 개발 중 · Private |
+| 🏰 | **Project Elysium** — Unity 6 기반 4인 협동 로그라이크 전술 디펜스 | 개발 중 · Private |
+
+<br>
+
+---
+
+<br>
+
 ## ✦ Public Repositories
 
 노션 포트폴리오에 정리된 프로젝트 중 소스가 공개된 저장소를 **최근 완료일 순**으로 정리했습니다.
 
 | Project | Period | Stack | Public Repositories |
 |:--|:--|:--|:--|
+| **[Hotaru](https://github.com/LuNaU1F320/Hotaru)**<br>AI 에이전트가 MCP로 함께 쓰는 실시간 협업 일정 관리 앱 | 2026.11 | Tauri 2 · React · TypeScript · Rust | [Source](https://github.com/LuNaU1F320/Hotaru) · [Release](https://github.com/LuNaU1F320/Hotaru/releases/latest) |
+| **[BandMixer Mk2](https://github.com/LuNaU1F320/BandMixer_Mk2)**<br>유튜브 링크 하나로 파트를 나눠 연습하는 음원 분리 앱 | 2026.10 | Tauri 2 · Rust · C++ · Kotlin · Swift | [Source](https://github.com/LuNaU1F320/BandMixer_Mk2) · [Release](https://github.com/LuNaU1F320/BandMixer_Mk2/releases/latest) |
 | **[AIRE](https://github.com/AIREProject/AI_RE)**<br>Unreal 기반 AI·Backend 연동 AX 프로젝트<br>2026 가상융합기술 아카데미 최우수상 | 2026.07–08 | Unreal 5.8 · C++ · Python · TypeScript | [Game Client](https://github.com/AIREProject/AI_RE) · [Server](https://github.com/AIREProject/AIRE_SERVER) · [Discord](https://github.com/AIREProject/AIRE_Discord) · [Web App](https://github.com/AIREProject/AIRE_WebApp) · [Kakao](https://github.com/AIREProject/AIRE_Kakao) · [Portfolio](https://futuristic-capricorn-176.notion.site/3cedbef4fbe58111a603e2d42c542416) |
 | **[MIMI](https://github.com/LuNaU1F320/MIMI)**<br>관객의 모바일 입력을 Unreal 전장으로 연결한 참여형 배틀로얄<br>해커톤 3위 | 2026.06 | Unreal 5.7 · C++ · Blueprint · JavaScript | [Source](https://github.com/LuNaU1F320/MIMI) · [Portfolio](https://futuristic-capricorn-176.notion.site/3c3dbef4fbe580ef9666da5295424344) |
 | **[AstroRail](https://github.com/LuNaU1F320/AstroRail)**<br>붕괴: 스타레일의 전투 구조를 재구성한 3D 턴제 RPG | 2026.05–06 | Unreal 5.7 · C++ · Blueprint | [Source](https://github.com/LuNaU1F320/AstroRail) · [Portfolio](https://futuristic-capricorn-176.notion.site/2fddbef4fbe582aabd20814f223d0796) |
@@ -312,6 +327,106 @@ QR 또는 URL로 참가한 관객의 모바일 입력을 Unreal 캐릭터에 적
 
 <br>
 
+## ✦ Tools I Built
+
+### 01 / [Hotaru](https://github.com/LuNaU1F320/Hotaru)
+
+`TAURI 2` · `REACT` · `TYPESCRIPT` · `RUST` · `MCP` · `PERSONAL TOOL`
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/LuNaU1F320/Hotaru"><img src="./assets/project-hotaru.png" alt="Hotaru gantt schedule" width="760"></a>
+</p>
+
+<br>
+
+**AI 에이전트와 같은 계획을 보고 관리하는 간트 차트 일정 앱**
+
+AI 에이전트로 개발하면 구현이 빨라지는 만큼 무엇을 어떤 순서로 만들지가 더 중요해집니다. 마일스톤을 간트와 칸반으로 관리하고, 에이전트가 MCP로 일정을 직접 조회하고 갱신하도록 만들었습니다. 지금은 쌀키우기의 전체 일정을 이 앱으로 관리합니다.
+
+<br>
+
+- 선후행 관계를 따라 후속 일정을 자동으로 미루는 연쇄 계산과 순환 의존성 차단
+- 실제 일정을 바꾸지 않고 영향을 먼저 보여 주는 일정 시뮬레이션
+- Tailscale로 접속하는 앱 내장 동기화 서버와 Yjs 실시간 공동 편집
+- GitHub Issue · Notion과 필드 단위 3-Way Merge 동기화
+- AI가 일정 조회 · 시뮬레이션 · 수정 · 외부 동기화를 처리하는 MCP 도구 11종
+
+<br>
+
+> **ROLE** — 기획 · 클라이언트 · 동기화 서버 · 외부 연동 · 배포<br>
+> **PROJECT** — 개인 프로젝트 · 첫 버전 3일 · AI 활용 개발
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/LuNaU1F320/Hotaru"><img src="https://img.shields.io/badge/VIEW-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hotaru source"></a>
+  <a href="https://github.com/LuNaU1F320/Hotaru/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-00C2FF?style=for-the-badge&logo=github&logoColor=white" alt="Download Hotaru"></a>
+</p>
+
+<br><br>
+
+### 02 / [BandMixer Mk2](https://github.com/LuNaU1F320/BandMixer_Mk2)
+
+`TAURI 2` · `RUST` · `C++` · `KOTLIN` · `SWIFT` · `ONNX RUNTIME`
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/LuNaU1F320/BandMixer_Mk2"><img src="./assets/project-bandmixer-mk2.png" alt="BandMixer Mk2 stem separation" width="760"></a>
+</p>
+
+<br>
+
+**유튜브 링크 하나로 파트를 나눠 연습하는 PC · Android · iOS 음원 분리 앱**
+
+미리 나눈 스템이 필요하고 무거웠던 Unity판 Band Mixer를 세 플랫폼의 가벼운 네이티브 앱으로 다시 만들었습니다. 분리 모델은 서버 없이 각 기기의 CPU에서 실행합니다.
+
+<br>
+
+- 최대 6파트를 같은 샘플 위치로 혼합하고 음높이를 유지한 0.5~1.5배속 재생
+- PyTorch 기반 HTDemucs를 C++ · ONNX로 옮겨 설치 파일 34% 축소
+- 검증을 통과한 결과만 라이브러리에 등록하는 분리 작업 수명 관리
+- 여러 링크를 한 곡씩 처리하고 재시도할 수 있는 유튜브 순차 대기열
+- 휴대폰에서 중단된 분리를 완료한 청크부터 이어가는 체크포인트
+
+<br>
+
+> **ROLE** — 기획 · PC/Android/iOS 클라이언트 · 분리 엔진 이식 · 빌드와 배포<br>
+> **PROJECT** — 개인 프로젝트 · 2026.10.07–25 (19일) · AI 활용 개발
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/LuNaU1F320/BandMixer_Mk2"><img src="https://img.shields.io/badge/VIEW-SOURCE-181717?style=for-the-badge&logo=github&logoColor=white" alt="BandMixer Mk2 source"></a>
+  <a href="https://github.com/LuNaU1F320/BandMixer_Mk2/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD-RELEASE-00C2FF?style=for-the-badge&logo=github&logoColor=white" alt="Download BandMixer Mk2"></a>
+</p>
+
+<br>
+
+---
+
+<br>
+
+## ✦ How I Work with AI Agents
+
+```text
+GDD & SYSTEM DOCS  →  HOTARU MILESTONE  →  GITHUB ISSUE & PLAN  →  AGENT IMPLEMENTATION  →  PLAY CHECK  →  PR & SCHEDULE SYNC
+```
+
+- **Agent Guidelines** — Claude Code와 Codex가 같은 프로젝트 지침을 공유하고, C# · Unity 에셋 · 문서별 규칙을 필요할 때만 로딩
+- **Task Breakdown** — 작업마다 담당 파일 범위 · 완료 기준 · 검증 방법을 지정하고, 범위가 겹치거나 요구사항이 불명확하면 중단
+- **Design Docs First** — GDD · 시스템 설계 · ADR을 먼저 확정하고 구현 항목 ID로 문서 · 마일스톤 · 이슈 · 코드를 연결
+- **Split Verification** — 에이전트는 컴파일과 관련 테스트까지, 조작감 · UI · 밸런스는 직접 플레이해서 확인
+- **Traceable Work** — 쌀키우기 기준 마일스톤 54개 · 이슈 64개 · PR 81개가 구현 계획과 구현 보고로 이어짐
+
+<br>
+
+---
+
+<br>
+
 ## ✦ Tech Stack
 
 <div align="center">
@@ -332,6 +447,15 @@ QR 또는 URL로 참가한 관객의 모바일 입력을 Unreal 캐릭터에 적
 ![Data Driven](https://img.shields.io/badge/Data--Driven_Design-FFB000?style=flat-square)
 ![Audio Systems](https://img.shields.io/badge/Audio_Systems-FF6B6B?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+#### AI Workflow & Tools
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 
 </div>
 
