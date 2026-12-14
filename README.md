@@ -23,28 +23,6 @@
 
 <br>
 
-## ✦ About Me
-
-전투의 **상태 흐름**, 플레이어의 **입력과 피드백**, 데이터를 실제 플레이로 연결하는 **게임플레이 시스템**에 집중합니다.<br>
-기능 하나를 만드는 데서 끝내지 않고, 서로 영향을 주는 규칙을 명확한 책임과 데이터 흐름으로 설계하는 것을 좋아합니다.
-
-<br>
-
-```text
-GAMEPLAY IDEA  →  SYSTEM DESIGN  →  DATA & STATE  →  PLAYER FEEDBACK
-```
-
-- 턴제 전투, 타겟팅, 상태 이상, 성장·보상 시스템
-- Subsystem / Component / Service 기반 책임 분리
-- DataTable · DataAsset · ScriptableObject · CSV/JSON · SaveGame
-- Animation Notify · VFX · UI와 게임 판정의 동기화
-
-<br>
-
----
-
-<br>
-
 ## ✦ Now Building
 
 | | Project | Status |
@@ -409,17 +387,23 @@ AI 에이전트로 개발하면 구현이 빨라지는 만큼 무엇을 어떤 �
 
 <br>
 
-## ✦ How I Work with AI Agents
+<br>
+
+## ✦ About Me
+
+전투의 **상태 흐름**, 플레이어의 **입력과 피드백**, 데이터를 실제 플레이로 연결하는 **게임플레이 시스템**에 집중합니다.<br>
+기능 하나를 만드는 데서 끝내지 않고, 서로 영향을 주는 규칙을 명확한 책임과 데이터 흐름으로 설계하는 것을 좋아합니다.
+
+<br>
 
 ```text
-GDD & SYSTEM DOCS  →  HOTARU MILESTONE  →  GITHUB ISSUE & PLAN  →  AGENT IMPLEMENTATION  →  PLAY CHECK  →  PR & SCHEDULE SYNC
+GAMEPLAY IDEA  →  SYSTEM DESIGN  →  DATA & STATE  →  PLAYER FEEDBACK
 ```
 
-- **Agent Guidelines** — Claude Code와 Codex가 같은 프로젝트 지침을 공유하고, C# · Unity 에셋 · 문서별 규칙을 필요할 때만 로딩
-- **Task Breakdown** — 작업마다 담당 파일 범위 · 완료 기준 · 검증 방법을 지정하고, 범위가 겹치거나 요구사항이 불명확하면 중단
-- **Design Docs First** — GDD · 시스템 설계 · ADR을 먼저 확정하고 구현 항목 ID로 문서 · 마일스톤 · 이슈 · 코드를 연결
-- **Split Verification** — 에이전트는 컴파일과 관련 테스트까지, 조작감 · UI · 밸런스는 직접 플레이해서 확인
-- **Traceable Work** — 쌀키우기 기준 마일스톤 54개 · 이슈 64개 · PR 81개가 구현 계획과 구현 보고로 이어짐
+- 턴제 전투, 타겟팅, 상태 이상, 성장·보상 시스템
+- Subsystem / Component / Service 기반 책임 분리
+- DataTable · DataAsset · ScriptableObject · CSV/JSON · SaveGame
+- Animation Notify · VFX · UI와 게임 판정의 동기화
 
 <br>
 
